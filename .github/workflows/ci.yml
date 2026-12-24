@@ -91,7 +91,7 @@ jobs:
 
   # The GitOps loop: rewrite the manifest's image tag in Git so ArgoCD syncs the
   # freshly-pushed image into the cluster. Commit-back over argocd-image-updater
-  # (ADR-007). Only on main; `[skip ci]` on the bump commit prevents a rebuild
+  # (ADR-006). Only on main; `[skip ci]` on the bump commit prevents a rebuild
   # loop (the bump touches k8s/ only — no new image to build).
   bump-manifest:
     needs: build-push

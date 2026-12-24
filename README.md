@@ -54,7 +54,7 @@ make down                # tear everything down — back to $0
 
 ```
 gitops-demo/
-├── app/                # sample service (Go or Python) + Dockerfile
+├── app/                # sample service (Go) + Dockerfile
 ├── k8s/                # Kubernetes manifests ArgoCD syncs (kustomize)
 ├── argocd/             # ArgoCD install notes + the Application manifest
 ├── .github/workflows/  # build + test + push image, bump manifest tag
