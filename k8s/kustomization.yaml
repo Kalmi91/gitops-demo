@@ -14,4 +14,4 @@ commonLabels:
 # new image into the cluster. This single line is the GitOps mutation point.
 images:
   - name: ghcr.io/kalmi91/gitops-demo
-    newTag: sha-f8501c14939148552d9f3ddcef98c76dd32ca405
+    newTag: sha-2e0e3974b81b543e059564f6d65c884161bcf802
